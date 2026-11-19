@@ -204,6 +204,10 @@
           "url": "https://arxiv.org/pdf/2606.05162"
         },
         {
+          "label": "Code",
+          "url": "https://github.com/cvlab-kaist/T2Mo"
+        },
+        {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2606.05162"
         }
@@ -235,8 +239,16 @@
       "arxiv": "2606.02491",
       "links": [
         {
+          "label": "Project",
+          "url": "https://cvlab-kaist.github.io/MORPHOS/"
+        },
+        {
           "label": "Paper",
           "url": "https://arxiv.org/pdf/2606.02491"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/cvlab-kaist/MORPHOS"
         },
         {
           "label": "arXiv",
@@ -270,6 +282,10 @@
       "accent": "sand",
       "booktitle": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
       "links": [
+        {
+          "label": "Project",
+          "url": "https://cvlab-kaist.github.io/MV-TAP/"
+        },
         {
           "label": "Paper",
           "url": "https://arxiv.org/pdf/2512.02006"

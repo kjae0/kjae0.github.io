@@ -4,7 +4,7 @@
   "title": "Jaeyeong Kim · KAIST AI",
   "description": "Jaeyeong Kim is an integrated M.S./Ph.D. student at KAIST AI, advised by Prof. Seungryong Kim. Research in practical 3D/4D generative models for real-world applications.",
   "siteUrl": "https://kjae0.github.io/",
-  "updated": "2026-10-08",
+  "updated": "2026-11-19",
   "portrait": "assets/images/portrait.jpg",
   "portraitAlt": "Portrait of Jaeyeong Kim",
   "portraitIsPlaceholder": false,
@@ -29,6 +29,12 @@
     "linkedin": "https://www.linkedin.com/in/jaeyeong-kim-3946432a9/"
   },
   "news": [
+    {
+      "date": "2026",
+      "label": "2026",
+      "text": "**Refin3R** is now available on **arXiv**.",
+      "publication": "refin3r"
+    },
     {
       "date": "2026",
       "label": "2026",
@@ -97,6 +103,41 @@
     }
   ],
   "publications": [
+    {
+      "id": "refin3r",
+      "title": "Refin3R: Geometry-Guided Refinement for Feed-Forward 3D Reconstruction",
+      "shortTitle": "Refin3R",
+      "arxiv": "2611.23051",
+      "authors": [
+        "Jongmin Lee",
+        "Jaeyeong Kim",
+        "Seungryong Kim"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "type": "preprint",
+      "image": "assets/images/refin3r.webp",
+      "imageWidth": 2600,
+      "imageHeight": 1227,
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://cvlab-kaist.github.io/Refin3R/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2611.23051"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/cvlab-kaist/Refin3R"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.23051"
+        }
+      ]
+    },
     {
       "id": "tetris3d",
       "title": "Tetris3D: 3D Scene Generation with Objects That Fit Together",

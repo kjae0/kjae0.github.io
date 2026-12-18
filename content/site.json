@@ -4,7 +4,7 @@
   "title": "Jaeyeong Kim · KAIST AI",
   "description": "Jaeyeong Kim is an integrated M.S./Ph.D. student at KAIST AI, advised by Prof. Seungryong Kim. Research in practical 3D/4D generative models for real-world applications.",
   "siteUrl": "https://kjae0.github.io/",
-  "updated": "2026-11-19",
+  "updated": "2026-12-18",
   "portrait": "assets/images/portrait.jpg",
   "portraitAlt": "Portrait of Jaeyeong Kim",
   "portraitIsPlaceholder": false,
@@ -32,13 +32,19 @@
     {
       "date": "2026",
       "label": "2026",
+      "text": "**LoP3R** is now available on **arXiv**.",
+      "publication": "lop3r"
+    },
+    {
+      "date": "2026",
+      "label": "2026",
       "text": "**Refin3R** is now available on **arXiv**.",
       "publication": "refin3r"
     },
     {
       "date": "2026",
       "label": "2026",
-      "text": "**Tetris3D** is now available on **arXiv**.",
+      "text": "**Tetris3D** has been accepted to **ICLR 2027**.",
       "publication": "tetris3d"
     },
     {
@@ -103,6 +109,40 @@
     }
   ],
   "publications": [
+    {
+      "id": "lop3r",
+      "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
+      "shortTitle": "LoP3R",
+      "arxiv": "2612.04356",
+      "authors": [
+        "Mungyeom Kim",
+        "Jahyeok Koo",
+        "Jongmin Lee",
+        "Honggyu An",
+        "Minkyeong Jeon",
+        "Jaeyeong Kim",
+        "Wonjun Seong",
+        "Hyeongbok Kim",
+        "Seungryong Kim"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "type": "preprint",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://cvlab-kaist.github.io/LoP3R/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2612.04356"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.04356"
+        }
+      ]
+    },
     {
       "id": "refin3r",
       "title": "Refin3R: Geometry-Guided Refinement for Feed-Forward 3D Reconstruction",

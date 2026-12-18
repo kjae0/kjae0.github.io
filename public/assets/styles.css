@@ -75,7 +75,7 @@ h2 { font-size: 20px; font-weight: 600; line-height: 1.4; }
 .publication { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 20px; align-items: start; margin-bottom: 28px; scroll-margin-top: 24px; }
 .publication:last-child { margin-bottom: 0; }
 .publication-group + .publication-group { margin-top: 30px; }
-.publication-group-title { margin-bottom: 18px; font-size: 17px; font-weight: 500; }
+.publication-group-title { margin-bottom: 18px; font-size: 20px; font-weight: 600; line-height: 1.4; }
 .publication-visual { position: relative; display: grid; place-items: center; min-width: 0; aspect-ratio: 22/13; overflow: hidden; background: #f3f3f3; }
 .publication-visual > img { width: 100%; height: 100%; object-fit: contain; }
 .publication-visual.has-media { aspect-ratio: auto; background: #fff; }

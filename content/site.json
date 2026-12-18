@@ -182,7 +182,6 @@
       "id": "tetris3d",
       "title": "Tetris3D: 3D Scene Generation with Objects That Fit Together",
       "shortTitle": "Tetris3D",
-      "arxiv": "2610.10539",
       "authors": [
         "Jaeyeong Kim",
         "Jinhyuk Jang",
@@ -191,8 +190,8 @@
         "Seungryong Kim"
       ],
       "year": 2026,
-      "venue": "arXiv",
-      "type": "preprint",
+      "venue": "ICLR",
+      "type": "conference",
       "image": "assets/images/tetris3d.png",
       "imageWidth": 1600,
       "imageHeight": 1179,
@@ -213,7 +212,8 @@
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2610.10539"
         }
-      ]
+      ],
+      "booktitle": "International Conference on Learning Representations"
     },
     {
       "id": "t2mo",

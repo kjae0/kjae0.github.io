@@ -72,6 +72,8 @@ export async function build() {
   for (const item of site.news) if (!ids.has(item.publication)) throw new Error(`Unknown news publication: ${item.publication}`);
   for (const url of Object.values(site.social)) if (url && !/^https:\/\//.test(url)) throw new Error('Social links must be empty or HTTPS URLs.');
   const publications = [...site.publications].sort((a, b) => b.year - a.year);
+  const publishedPapers = publications.filter((p) => p.type !== 'preprint');
+  const preprints = publications.filter((p) => p.type === 'preprint');
   const newsItem = (item) => `<li><time datetime="${e(item.date)}">${e(item.label)}</time><a href="#${e(item.publication)}">${e(item.text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')}</a></li>`;
   const social = Object.entries({ scholar: 'Scholar', github: 'GitHub', linkedin: 'LinkedIn' }).map(([key, label]) => site.social[key]
     ? `<a class="social-link" href="${e(site.social[key])}" ${external}>${icon(key)}${label}</a>`
@@ -93,7 +95,7 @@ export async function build() {
     RECENT_NEWS: site.news.slice(0, 5).map(newsItem).join(''),
     EARLIER_NEWS: site.news.length > 5 ? `<details class="earlier-news"><summary>View earlier updates <span aria-hidden="true">+</span></summary><ul class="news-list">${site.news.slice(5).map(newsItem).join('')}</ul></details>` : '',
     FILTERS: ['all', ...years].map((year) => `<button type="button" data-filter="${year}" aria-pressed="${year === 'all'}">${year === 'all' ? 'All' : year}</button>`).join(''),
-    PUBLICATIONS: publications.map((p) => publication(p, site.name)).join('\n'),
+    PUBLICATIONS: `<section class="publication-group" aria-labelledby="published-title"><h3 class="publication-group-title" id="published-title">Publications</h3>${publishedPapers.map((p) => publication(p, site.name)).join('\n')}</section><section class="publication-group" aria-labelledby="preprints-title"><h3 class="publication-group-title" id="preprints-title">Preprints</h3>${preprints.map((p) => publication(p, site.name)).join('\n')}</section>`,
     EDUCATION: site.education.map((item) => profileEntry({ title: `${item.degree} · ${item.school}`, detail: item.detail, advisor: item.advisor, advisorUrl: item.advisorUrl, logo: item.logo })).join(''),
     EXPERIENCES: site.experiences.map((item) => profileEntry({ title: item.organization, detail: item.role, advisor: item.advisor, logo: item.logo })).join(''),
     YEAR: e(site.updated.slice(0, 4)), UPDATED: new Date(`${site.updated}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }),

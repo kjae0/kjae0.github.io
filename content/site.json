@@ -4,7 +4,7 @@
   "title": "Jaeyeong Kim · KAIST AI",
   "description": "Jaeyeong Kim is an integrated M.S./Ph.D. student at KAIST AI, advised by Prof. Seungryong Kim. Research in practical 3D/4D generative models for real-world applications.",
   "siteUrl": "https://kjae0.github.io/",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "portrait": "assets/images/portrait.jpg",
   "portraitAlt": "Portrait of Jaeyeong Kim",
   "portraitIsPlaceholder": false,
@@ -109,6 +109,43 @@
     }
   ],
   "publications": [
+    {
+      "id": "trackopt",
+      "title": "TrackOpt: Your 3D Tracker Can Do Better Without Retraining",
+      "citationTitle": "Your 3D Tracker Can Do Better Without Retraining",
+      "shortTitle": "TrackOpt",
+      "arxiv": "2612.04828",
+      "authors": [
+        "Seokyeong Lee",
+        "Jahyeok Koo",
+        "Seokju Cho",
+        "Inès Hyeonsu Kim",
+        "Junghyun Park",
+        "Jaeyeong Kim",
+        "Mungyeom Kim",
+        "Seungryong Kim"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "type": "preprint",
+      "image": "assets/images/trackopt.jpg",
+      "imageWidth": 1920,
+      "imageHeight": 780,
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://cvlab-kaist.github.io/TrackOpt/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2612.04828"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.04828"
+        }
+      ]
+    },
     {
       "id": "lop3r",
       "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
